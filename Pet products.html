@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAWS & WHISKERS</title>
+    <style>
+      body {
+            background-image: url("https://png.pngtree.com/thumb_back/fw800/background/20210902/pngtree-animal-pet-blue-pink-simple-cartoon-image_782332.jpg");
+            background-position: center;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color:  #ff7f50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+
+        header h1{
+            text-align: center;
+        }
+
+        section {
+            margin: 1%;
+        }
+
+        .pet-card{
+            width: 24%;
+            margin-top: 1%;
+            margin-right: 1%;
+            background-color: #fff;
+            border-radius: 8px;
+            box-sizing: border-box;
+            float: left;
+        }
+
+        .pet-card:hover {
+            transform: scale(1.05);
+            background-color:  rgba(255,255,255,0.5);
+        }
+
+        .pet-image {
+            width: 80%;
+            height: auto;
+        }
+
+        .pet-details {
+            margin-top: 10px;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            padding: 10px ;
+            text-align: center;
+            font-size: 16px;
+            margin: 4px ;
+            cursor: pointer;
+            border-radius: 4px;
+            float: right;
+        }
+
+        button:hover{
+            color: blue;
+        }
+        ul{
+            display: inline;
+        }
+        div{
+            display: inline;
+        }
+        a
+        {
+            color: black;
+            text-align: center;
+        }
+        a:hover
+        {
+            color:blue;
+        }
+        li{
+            display: inline;
+            padding: 15px;
+        }
+        footer {
+		    text-align: center;
+            padding: 15px;
+		}
+			
+        
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PAWS & WHISKERS</h1>
+        <ul>
+            <li> <a href="C:\Users\Hp\Desktop\New folder\mini-project\About us.html">About Us</a></li>
+            <li> <a href="C:\Users\Hp\Desktop\New folder\mini-project\pet store.html">Pet Store</a></li>
+            <li> <a href="C:\Users\Hp\Desktop\New folder\mini-project\Pet products.html">Pet Products</a></li>
+        </ul>
+    </header>
+
+        <div class="pet-card" id="Cat">
+            <table>
+            <td>
+                <image><img class="pet-image" src="https://m.media-amazon.com/images/I/61IUJIyK2yL._SX522_.jpg" alt="Dog Food" ></image>
+            </td> 
+            <td>
+                <div class="pet-details">
+                    <p>Pedigree Puppy Dry Dog Food, Chicken & Milk, 3kg Pack</p>
+                    <p>M.R.P: &#8377;<del>950</del></p>
+                    <p>Selling Price: &#8377;850</p>
+                    <button onclick="redirectToDashboard()">Order Now</a>
+                </div>
+            </td>
+            </table>
+        </div>
+
+        <div class="pet-card" id="DOg">
+        <table>
+          <td><image><img class="pet-image" src="https://m.media-amazon.com/images/I/51WdXA4Yn9L._SX300_SY300_QL70_FMwebp_.jpg" alt="Dog Food" ></image></td> 
+            <td>
+                <div class="pet-details">
+                    <p>Drools Optimum Performance Adult Dry Dog Food, Chicken Flavor, 10kg</p>
+                    <p>M.R.P: &#8377;<del>1,500</del></p>
+                    <p>Selling Price: &#8377;1,299</p>
+                    <button onclick="redirectToDashboard()">Order Now</a>
+                </div>
+            </td>
+        </table>
+        </div>
+
+
+        <div class="pet-card" id="Dog">
+            <table>
+            <td>
+                <image><img class="pet-image" src="https://m.media-amazon.com/images/I/51KZuIFqRBL._SX300_SY300_QL70_FMwebp_.jpg" alt="Dog Food" ></image></td> 
+            <td>
+                <div class="pet-details">
+                    <p>Pedigree Adult Wet Dog Food, Chicken & Liver Chunks in Gravy, 70 g (Pack of 15)</p>
+                    <p>M.R.P: &#8377;<del>2,000</del></p>
+                    <p>Selling Price: &#8377;1,799</p>
+                    <button onclick="redirectToDashboard()">Order Now</a>
+                </div>
+            </td>
+            </table>
+        </div>
+
+        <div class="pet-card" id="Dog">
+            <table>
+          <td><image><img class="pet-image" src="https://m.media-amazon.com/images/I/51TZQPCAzVL._SX300_SY300_QL70_FMwebp_.jpg" alt="Dog Food" ></image></td> 
+            <td><div class="pet-details">
+                <p>Drools Puppy Real Chicken and Chicken Liver Chunks in Gravy 150gm Each, Pack of 30</p>
+                <p>M.R.P: &#8377;<del>1,000</del></p>
+                <p>Selling Price: &#8377;899</p>
+                <button onclick="redirectToDashboard()">Order Now</a>
+            </div></td>
+        </table>
+        </div>
+
+        <div class="pet-card" id="Dog">
+            <table>
+          <td><image><img class="pet-image" src="https://m.media-amazon.com/images/I/413IiLatqYL._SX300_SY300_QL70_FMwebp_.jpg" alt="Dog Treat" ></image></td> 
+            <td><div class="pet-details">
+                <p>Drools Absolute Calcium Bone Jar,  40 Pieces (600g)</p>
+                <p>M.R.P: &#8377;<del>500</del></p>
+                <p>Selling Price: &#8377;419</p>
+                <button onclick="redirectToDashboard()">Order Now</a>
+            </div></td>
+        </table>
+        </div>
+		
+        <div class="pet-card" id="Dog">
+            <table>
+          <td><image><img class="pet-image" src="https://rukminim2.flixcart.com/image/416/416/kd7pevk0/pet-treat/e/2/g/0-96-dog-mjl2-pedigree-original-imafu6yt8mykvdth.jpeg?q=70" alt="Dog Treat" ></image></td> 
+            <td><div class="pet-details">
+                <p>PEDIGREE Dog Treats Meat Jerky Stix </p>
+                <p>M.R.P: &#8377;<del>2,000</del></p>
+                <p>Selling Price: &#8377;1,799</p>
+                <button onclick="redirectToDashboard()">Order Now</a>
+            </div></td>
+        </table>
+        </div>
+		
+		<div class="pet-card" id="Cat">
+            <table>
+          <td><image><img class="pet-image" src="https://m.media-amazon.com/images/I/51v1mffD4XL._SX300_SY300_QL70_FMwebp_.jpg" alt="Cat" ></image></td> 
+            <td><div class="pet-details">
+                <p>Whiskas Adult Dry Cat Food Food, 1.2kg Pack </p>
+                <p>M.R.P: &#8377;<del>450</del></p>
+                <p>Selling Price: &#8377;400 </p>
+                <button onclick="redirectToDashboard()">Order Now</a>
+            </div></td>
+        </table>
+        </div>
+		
+        <div class="pet-card" id="Fish">
+            <table>
+          <td><image><img class="pet-image" src="https://m.media-amazon.com/images/I/41HEAmyLy+L._SY300_SX300_.jpg" alt="Fish Food" ></image></td> 
+            <td><div class="pet-details">
+                <p>Boltz Freeze Dried Blood Worms Stick Fish Food 50 Grams</p>
+                <p>M.R.P: &#8377;<del>799</del></p>
+                <p>Selling Price: &#8377;599 </p>
+                <button onclick="redirectToDashboard()">Order Now</a>
+            </div></td>
+        </table>
+        </div>
+		
+        <div class="pet-card" id="Fish">
+            <table>
+          <td><image><img class="pet-image" src="https://m.media-amazon.com/images/I/518r0UEPcaL._SX300_SY300_QL70_FMwebp_.jpg" alt="Fish Food" ></image></td> 
+            <td><div class="pet-details">
+                <p>SF+ True Color Fish Food for Oscar </p>
+                <p>M.R.P: &#8377;<del>1500</del></p>
+                <p>Selling Price: &#8377;899 </p>
+                <button onclick="redirectToDashboard()">Order Now</a>
+            </div></td>
+        </table>
+        </div>
+		
+        <div class="pet-card" id="Fish">
+            <table>
+          <td><image><img class="pet-image" src="https://m.media-amazon.com/images/I/51c6wWE0MML._SX300_SY300_QL70_FMwebp_.jpg" alt="Fish food" ></image></td> 
+            <td><div class="pet-details">
+                <p>Ocean Free XO Ever Red Flowerhorn Fish Food </p>
+                <p>M.R.P: &#8377;<del>999</del></p>
+                <p>Selling Price: &#8377;799 </p>
+                <button onclick="redirectToDashboard()">Order Now</a>
+            </div></td>
+        </table>
+        </div>
+        <div class="pet-card" id="Fish">
+            <table>
+          <td><image><img class="pet-image" src="https://m.media-amazon.com/images/I/51C2ll1fPeL._SX300_SY300_QL70_FMwebp_.jpg" alt="Fish Food" ></image></td> 
+            <td><div class="pet-details">
+                <p>Ocean Free XO Humpy Head  Flowerhorn Fish Food</p>
+                <p>M.R.P: &#8377;<del>999</del></p>
+                <p>Selling Price: &#8377;799 </p>
+                <button onclick="redirectToDashboard()">Order Now</a>
+            </div></td>
+        </table>
+        </div>
+        <div class="pet-card" id="Fish">
+            <table>
+          <td><image><img class="pet-image" src="https://m.media-amazon.com/images/I/71NvOKqi7xL._SX522_.jpg" alt="Fish Food" ></image></td> 
+            <td><div class="pet-details">
+                <p>TUNAI Freeze Dried Meal Worms with 56% Protein</p>
+                <p>M.R.P: &#8377;<del>500</del></p>
+                <p>Selling Price: &#8377;333</p>
+                <button onclick="redirectToDashboard()">Order Now</a>
+            </div></td>
+        </table>
+        </div>
+    <script>
+        function redirectToDashboard()
+        {
+            window.location.href="Pet products form.html";
+        }
+    </script>
+		<footer>
+ <div class="footer">.
+    <h2>Contact Us</h2>
+    <p>Phone: (123) 456-7890</p>
+    <p>Email: info@pawsandwhiskers.com</p>
+ </div>
+
+ <div class="footer">
+    <h2>Follow Us</h2>
+    <p>Stay updated with our latest news and events. Follow us on:</p>
+    <ul>
+      <li><a href="https://www.facebook.com/pawsandwhiskers/">Facebook</a></li>
+      <li><a href="https://www.instagram.com/pawsandwhiskers/">Instagram</a></li>
+      <li><a href="https://twitter.com/pawsandwhiskers">Twitter</a></li>
+    </ul>
+ </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Whiskers</title>
+    <style>
+        body {
+            background-image: url("https://png.pngtree.com/thumb_back/fw800/background/20210902/pngtree-animal-pet-blue-pink-simple-cartoon-image_782332.jpg");
+            background-position: center;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color:  #ff7f50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+
+        section {
+            margin-left: 1%;
+            margin-right: 1%;
+        }
+
+        .pet-card{
+            width: 19%;
+            margin-top: 1%;
+            margin-right: 1%;
+            background-color: #fff;
+            border-radius: 8px;
+            box-sizing: border-box;
+            float: inline-start;
+        }
+
+        .pet-card:hover {
+            transform: scale(1.05);
+            background-color: rgba(255,255,255,0.5);
+        }
+
+        .pet-image {
+            width: 45%;
+            height: auto;
+        }
+
+        .pet-details {
+            margin-top: 10px;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px ;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        ul{
+            display: inline;
+            text-align: center;
+        }
+        div{
+            display: inline;
+        }
+        a
+        {
+            color: black;
+            text-align: center;
+        }
+        a:hover
+        {
+            color:blue;
+        }
+        li{
+            display: inline;
+            padding: 15px;
+            text-align: center;
+        }
+		 footer {
+            text-align: center;
+            padding: 15px;
+        }
+        
+        
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PAWS & WHISKERS</h1>
+        <ul>
+            <li> <a href="C:\Users\Hp\Desktop\New folder\mini-project\About us.html">About Us</a></li>
+            <li> <a href="C:\Users\Hp\Desktop\New folder\mini-project\pet store.html">Pet Store</a></li>
+            <li> <a href="C:\Users\Hp\Desktop\New folder\mini-project\Pet products.html">Pet Products</a></li>
+        </ul>
+    </header>
+
+    <section>
+        <div class="pet-card" id="Cat">
+           <img class="pet-image" src="https://media.istockphoto.com/id/172762572/photo/little-cat-and-iguana.jpg?s=612x612&w=0&k=20&c=y6U2_Fow3gk_TgUe6X64PsIyXbsw27TeeqGVRNU8XwE=" alt="Cat">
+            <div class="pet-details">
+                <h2>Persian Cat</h2>
+                <p>Age: just born kittens</p>
+                <p>Gender: Male & Female</p>
+                <p>price: &#8377;8,000</p>
+                <button onclick="redirectToDashboard()">Buy now</a>
+            </div>
+        </div>
+
+        <div class="pet-card" id="Cat">
+        <img class="pet-image" src="https://st.depositphotos.com/1827769/3922/i/450/depositphotos_39223591-stock-photo-pedigreed-sphynx-cats.jpg" alt="Cat" >
+            <div class="pet-details">
+                <h2>Sphynx Cat</h2>
+                <p>Age: 2 Months</p>
+                <p>Gender: Male</p>
+                <p>Price: &#8377;15,000</p>
+                <button onclick="redirectToDashboard()">Buy now</a>
+
+            </div>
+        </div>
+		
+        <div class="pet-card">
+        <img class="pet-image" src="https://www.petshopinkolkata.in/wp-content/uploads/2021/10/german-shephard-puppy-for-sale-in-Kolkata.jpg" alt="Dog" >
+            <div class="pet-details">
+                <h2>German Shepard</h2>
+                <p>Age: 3 Months</p>
+                <p>Gender: Male</p>
+                <p>Price: &#8377;20,000</p>
+                <button onclick="redirectToDashboard()">Buy now</a>
+            </div>
+        </div>
+		
+        <div class="pet-card">
+        <img class="pet-image" src="https://petcaretips.in/wp-content/uploads/2022/07/pitbull-puppy-price-in-india.jpg" alt="Dog" >
+            <div class="pet-details">
+                <h2>Pitbull Puppy</h2>
+                <p>Age: 3 Months</p>
+                <p>Gender: Male</p>
+                <p>Price: &#8377;28,000</p>
+                <button onclick="redirectToDashboard()">Buy now</a>
+            </div>
+        </div>
+		
+        <div class="pet-card">
+        <img class="pet-image" src="https://petslan.com/wp-content/uploads/2022/09/siberian-husky-puppy.jpg" alt="Dog" ></image>
+            <div class="pet-details">
+                <h2>Husky Puppy </h2>
+                <p>Age: 5 months</p>
+                <p>Gender: Female</p>
+                <p>Price: &#8377;35,000</p>
+                <button onclick="redirectToDashboard()" >Buy now</a>
+            </div>
+        </div>
+		 <div class="pet-card">
+          <img class="pet-image" src="https://www.thesprucepets.com/thmb/jwl9xHeAKuhgqQUxZs-vv25kIZc=/2700x0/filters:no_upscale():strip_icc()/GettyImages-621462292-a3326b585b1b46119e4e5eb06bbed3c3.jpg" height="10" width="10" alt="Cat"  >
+            <div class="pet-details">
+                <h2>Birman Cat</h2>
+                <p>Age: 3 Months</p>
+                <p>Gender: Female</p>
+                <p>Price: &#8377;12,000</p>
+                <button onclick="redirectToDashboard()">Buy now</a>
+
+            </div>
+        </div>
+        <div class="pet-card">
+            <image>  <img class="pet-image" src="https://bangalorepups.com/images/golden-retriever/golden-retriever-puppies-sale-bangalore-3.jpg" alt="Dog" ></image>
+            <div class="pet-details">
+                <h2>Golden Retriver</h2>
+                <p>Age: 5 months</p>
+                <p>Gender: FeMale </p>
+                <p>Price: &#8377;18,000</p>
+                <button onclick="redirectToDashboard()">Buy now</a>
+            </div>
+        </div>
+		
+        <div class="pet-card">
+            <img class="pet-image" src="https://5.imimg.com/data5/ANDROID/Default/2022/3/WE/UI/ZX/101652994/product-jpeg-500x500.jpg" alt="Fish" ></image>
+            <div class="pet-details">
+                <h2>Flowern Horn Fish</h2>
+                <p>Age: 2 months</p>
+                <p>Gender:  Male</p>
+                <p>Price: &#8377;3,500</p>
+                <button onclick="redirectToDashboard()">Buy now</a>
+            </div>
+        </div>
+		
+        <div class="pet-card">
+            <img class="pet-image" src="https://5.imimg.com/data5/ANDROID/Default/2021/12/XI/OD/LN/112028672/product-jpeg-500x500.jpg" alt="Fish" ></image>
+            <div class="pet-details">
+                <h2>Parrot Fish</h2>
+                <p>Age: 3 months</p>
+                <p>Gender: Male and Female</p>
+                <p>Price: &#8377;500 per pair</p>
+                <button onclick="redirectToDashboard()">Buy now</a>
+            </div>
+        </div>
+		
+        <div class="pet-card">
+            <img class="pet-image" src="https://2.wlimg.com/product_images/bc-full/2023/9/12155396/24k-golden-head-arowana-fish-1688970621-6974425.jpeg" alt="Fish" ></image>
+            <div class="pet-details">
+                <h2>24K golden Arowana</h2>
+                <p>Age: 6 months</p>
+                <p>Gender: Male</p>
+                <p>Price: &#8377;25,000 </p>
+                <button onclick="redirectToDashboard()">Buy now</a>
+            </div>
+        </div>
+    </section>
+	<script>
+        function redirectToDashboard()
+        {
+            window.location.href="pet store form.html";
+        }
+    </script>
+	
+	<footer>
+ <div class="footer">.
+    <h2>Contact Us</h2>
+    <p>Phone: (123) 456-7890</p>
+    <p>Email: info@pawsandwhiskers.com</p>
+ </div>
+
+ <div class="footer">
+    <h2>Follow Us</h2>
+    <p>Stay updated with our latest news and events. Follow us on:</p>
+    <ul>
+      <li><a href="https://www.facebook.com/pawsandwhiskers/">Facebook</a></li>
+      <li><a href="https://www.instagram.com/pawsandwhiskers/">Instagram</a></li>
+      <li><a href="https://twitter.com/pawsandwhiskers">Twitter</a></li>
+    </ul>
+ </div>
+</footer>
+</body>
+</html>
